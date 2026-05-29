@@ -1,0 +1,16 @@
+@font-face {
+  font-family: "ITC Avant Garde Gothic Pro";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('ITCAvantGardeGothicProBook.woff2') format('woff2'),
+       url('ITCAvantGardeGothicProBook.woff') format('woff');
+}
+@font-face {
+  font-family: "ITC Avant Garde Gothic Pro";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('ITCAvantGardeGothicProBold.woff2') format('woff2'),
+       url('ITCAvantGardeGothicProBold.woff') format('woff');
+}
